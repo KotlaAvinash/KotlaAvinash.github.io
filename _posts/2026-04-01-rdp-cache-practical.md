@@ -2,7 +2,7 @@
 title: "Practical RDP Cache Forensics: Extracting Visual Evidence with bmc-tools"
 date: 2026-04-01
 categories: [Cybersecurity, DFIR]
-tags: [Forensics, RDP, Windows, Incident Response, BMC-Tools, 13Cubed]
+tags: [DFIR, Forensics, CyberSecurity, RDP, Windows, Incident Response, BMC-Tools, 13Cubed]
 image:
   path: /assets/img/posts/rdp-cache-practical/banner.png
   alt: Practical RDP Cache Forensics — Assembling the pieces

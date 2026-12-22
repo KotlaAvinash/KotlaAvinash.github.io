@@ -2,7 +2,7 @@
 title: "Your phone left the PC. Its footprints didn't."
 date: 2026-10-21
 categories: [DFIR, Forensics]
-tags: [Windows, Forensics, DFIR, PhoneLink, SQLite, Android, Artifacts, Digital Forensics, Incident Response]
+tags: [DFIR, Forensics, CyberSecurity, Windows, PhoneLink, SQLite, Android, Artifacts, Digital Forensics, Incident Response]
 image:
   path: /assets/img/posts/phone-link-forensics/banner.png
   alt: Microsoft Phone Link — What it leaves behind on Windows

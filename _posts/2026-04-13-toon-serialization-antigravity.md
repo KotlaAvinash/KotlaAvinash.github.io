@@ -2,7 +2,7 @@
 title: "Optimizing LLM Workloads: How TOON Serialization Slashes Token Usage by 60% and the Rise of Agent-First Development"
 date: 2026-04-13
 categories: [AI, Engineering]
-tags: [LLM, TOON, Token Optimization, Google Antigravity, Data Serialization, RAG, Prompt Engineering, Agent-First IDE]
+tags: [AI, Engineering, LLM, TOON, Token Optimization, Google Antigravity, Data Serialization, RAG, Prompt Engineering, Agent-First IDE]
 image:
   path: /assets/img/posts/toon-antigravity/banner.png
   alt: TOON Serialization and Google Antigravity — The Future of LLM Data Architecture

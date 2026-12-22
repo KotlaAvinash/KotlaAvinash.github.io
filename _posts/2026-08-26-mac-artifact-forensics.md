@@ -2,7 +2,7 @@
 title: "macOS Artifact Forensics: What the Mac Leaves Behind"
 date: 2026-08-26
 categories: [DFIR, Forensics]
-tags: [macOS, Forensics, DFIR, KnowledgeC, FSEvents, QuarantineEvents, LaunchAgents, Plist, Unified Logs, Incident Response]
+tags: [DFIR, Forensics, CyberSecurity, macOS, KnowledgeC, FSEvents, QuarantineEvents, LaunchAgents, Plist, Unified Logs, Incident Response]
 mermaid: true
 image:
   path: /assets/img/posts/mac-artifact-forensics/banner.png

@@ -2,7 +2,7 @@
 title: "Mac Imaging Made Easy with Fuji: Modern macOS DFIR Acquisition Deep Dive"
 date: 2026-03-18
 categories: [Cybersecurity, DFIR]
-tags: [Forensics, macOS, Fuji, APFS, Apple Silicon, Logical Acquisition, Unified Logs, Open Source]
+tags: [DFIR, Forensics, CyberSecurity, macOS, Fuji, APFS, Apple Silicon, Logical Acquisition, Unified Logs, Open Source]
 mermaid: true
 image:
   path: /assets/img/posts/fuji-mac-imaging/banner.jpg

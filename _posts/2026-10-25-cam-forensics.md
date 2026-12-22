@@ -2,7 +2,7 @@
 title: "My PC was keeping a diary of every app that used my camera. Then I almost erased it."
 date: 2026-10-25
 categories: [DFIR, Forensics]
-tags: [Windows, Forensics, DFIR, SQLite, Camera, Microphone, Capability Access Manager, App Access History, Digital Forensics, Incident Response]
+tags: [DFIR, Forensics, CyberSecurity, Windows, SQLite, Camera, Microphone, Capability Access Manager, App Access History, Digital Forensics, Incident Response]
 image:
   path: /assets/img/posts/cam-forensics/banner.png
   alt: Windows Capability Access Manager — the hidden diary of every app that used your camera and mic

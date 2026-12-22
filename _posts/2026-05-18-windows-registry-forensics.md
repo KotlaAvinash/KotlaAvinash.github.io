@@ -2,7 +2,7 @@
 title: "Windows Registry Forensics: The Investigator's Guide to What Your PC Is Hiding"
 date: 2026-05-18
 categories: [DFIR, Forensics]
-tags: [Registry, NTUSER.DAT, SAM, SYSTEM, SOFTWARE, ShellBags, UserAssist, USB Forensics, Digital Forensics, DFIR, Anti-Forensics]
+tags: [DFIR, Forensics, Digital Forensics, Windows, Registry, NTUSER.DAT, SAM, SYSTEM, SOFTWARE, ShellBags, UserAssist, USB Forensics, Anti-Forensics]
 image:
   path: /assets/img/posts/windows-registry-forensics/banner.png
   alt: Windows Registry Forensics — Hives, Artifacts, and What Investigators Really Find

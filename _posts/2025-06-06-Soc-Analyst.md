@@ -2,7 +2,7 @@
 title: "What is SOC? Roles, Skills, and Certifications for SOC Analysts"
 date: 2025-06-06
 categories: [CyberSecurity]
-tags: [SOC Analyst]
+tags: [SOC, SOC Analyst, CyberSecurity, Blue Team, Incident Response, Threat Detection, SIEM]
 ---
 
 # what is SOC

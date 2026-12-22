@@ -2,7 +2,7 @@
 title: "Linux Artifact Forensics: What to Check When All You Have Is a Raw Image"
 date: 2026-06-10
 categories: [DFIR, Forensics]
-tags: [Linux, Forensics, DFIR, Disk Image, EXT4, Bash History, Syslog, Journald, Incident Response]
+tags: [DFIR, Forensics, CyberSecurity, Linux, Disk Image, EXT4, Bash History, Syslog, Journald, Incident Response]
 mermaid: true
 image:
   path: /assets/img/posts/linux-artifact-forensics/banner.png

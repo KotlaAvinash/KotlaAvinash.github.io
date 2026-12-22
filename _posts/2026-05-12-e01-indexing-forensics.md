@@ -2,7 +2,7 @@
 title: "How Forensic Indexing Actually Works on E01 Disk Images"
 date: 2026-05-12
 categories: [DFIR, Forensics]
-tags: [E01, Forensic Indexing, Digital Forensics, Disk Imaging, Search Engines, Sleuth Kit, Tantivy, bulk_extractor]
+tags: [DFIR, Forensics, Digital Forensics, E01, Forensic Indexing, Disk Imaging, Search Engines, Sleuth Kit, Tantivy, bulk_extractor]
 image:
   path: /assets/img/posts/e01-indexing-forensics/banner.png
   alt: How Forensic Indexing Works on E01 Disk Images — From Raw Bytes to Sub-Second Search

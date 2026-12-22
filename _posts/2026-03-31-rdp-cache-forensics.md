@@ -2,7 +2,7 @@
 title: "RDP Cache Forensics: The Definitive Zero-to-Hero Guide to Bitmap Tile Reconstruction"
 date: 2026-03-31
 categories: [Cybersecurity, DFIR]
-tags: [Forensics, RDP, Windows, Lateral Movement, Incident Response, Bitmap Cache]
+tags: [DFIR, Forensics, SOC, CyberSecurity, RDP, Windows, Lateral Movement, Incident Response, Bitmap Cache]
 image:
   path: /assets/img/posts/rdp-cache-forensics/banner.png
   alt: RDP Cache Forensics — Cyberpunk Digital Forensics Cover

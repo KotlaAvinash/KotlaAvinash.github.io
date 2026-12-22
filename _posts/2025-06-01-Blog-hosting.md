@@ -2,7 +2,7 @@
 title: "How to Host a Website Using GitHub and Chirpy Starter"
 date: 2025-06-01
 categories: [web Development]
-tags: [jekyll, ruby, vs-code]
+tags: [jekyll, ruby, vs-code, Web Development, GitHub Pages, Chirpy, Blogging]
 ---
 
 ## 🚀 How to Host a Website Using GitHub and Chirpy Starter

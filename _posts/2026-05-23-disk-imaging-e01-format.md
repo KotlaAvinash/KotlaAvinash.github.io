@@ -2,7 +2,7 @@
 title: "Disk Imaging & the E01 Format — How It Really Works"
 date: 2026-05-23
 categories: [DFIR, Forensics]
-tags: [E01, Disk Imaging, Digital Forensics, EnCase, Expert Witness Format, Forensic Acquisition, Segment Pointer]
+tags: [DFIR, Forensics, Digital Forensics, E01, Disk Imaging, EnCase, Expert Witness Format, Forensic Acquisition, Segment Pointer]
 image:
   path: /assets/img/posts/e01-imaging-format/banner.png
   alt: Disk Imaging and E01 Format — How It Really Works

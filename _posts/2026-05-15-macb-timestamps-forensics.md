@@ -2,7 +2,7 @@
 title: "MACB Timestamps in Forensics: The Beginner's Guide to File Timeline Analysis"
 date: 2026-05-15
 categories: [DFIR, Forensics]
-tags: [MACB, Timestamps, NTFS, MFT, Digital Forensics, Timestomping, Timeline Analysis, Anti-Forensics]
+tags: [DFIR, Forensics, Digital Forensics, Windows, MACB, Timestamps, NTFS, MFT, Timestomping, Timeline Analysis, Anti-Forensics]
 image:
   path: /assets/img/posts/macb-timestamps-forensics/banner.png
   alt: MACB Timestamps — Modified, Accessed, Changed, Birth — Digital Forensics Guide

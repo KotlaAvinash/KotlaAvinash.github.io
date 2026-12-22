@@ -2,7 +2,7 @@
 title: "NTFS Forensics: What Really Happens When You Delete a File"
 date: 2026-05-19
 categories: [DFIR, Forensics]
-tags: [NTFS, MFT, UsnJrnl, LogFile, Alternate Data Streams, File Carving, Slack Space, Digital Forensics, DFIR, Anti-Forensics]
+tags: [DFIR, Forensics, Digital Forensics, Windows, NTFS, MFT, UsnJrnl, LogFile, Alternate Data Streams, File Carving, Slack Space, Anti-Forensics]
 image:
   path: /assets/img/posts/ntfs-forensics-deep-dive/banner.png
   alt: NTFS Forensics Deep Dive — MFT, Journals, ADS and What Deletion Actually Means

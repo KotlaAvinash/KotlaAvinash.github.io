@@ -2,7 +2,7 @@
 title: "LOLBins Explained: How Living Off the Land Binaries Work, Why They Matter, and How to Hunt Them"
 date: 2026-12-22
 categories: [CyberSecurity, DFIR, Threat Hunting]
-tags: [LOLBins, LOLBAS, Living Off the Land, Defense Evasion, Threat Hunting, Sysmon, SOC, Windows Forensics, MITRE ATT&CK, DFIR]
+tags: [CyberSecurity, DFIR, SOC, Threat Hunting, Windows, LOLBins, LOLBAS, Living Off the Land, Defense Evasion, Sysmon, Windows Forensics, MITRE ATT&CK]
 image:
   path: /assets/img/posts/lolbins-living-off-the-land/banner.jpg
   alt: LOLBins Explained — Living Off the Land Binaries & How to Hunt Them
